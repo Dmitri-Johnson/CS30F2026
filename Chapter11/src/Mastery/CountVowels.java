@@ -45,7 +45,7 @@ public class CountVowels
 						vowelSum += 1;
 					}
 					
-				}//ends for loop
+				}
 				
 			}
 			
