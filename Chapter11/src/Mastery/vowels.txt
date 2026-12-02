@@ -1,0 +1,1 @@
+Whenever I hover over my doc, my text cursor turns white even when the text color is black. I can hardly see my text cursor now since it blends in with the white background.
