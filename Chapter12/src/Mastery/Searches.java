@@ -1,22 +1,9 @@
 package Mastery;
 
-/*
- * Searches.java
- * A class that implements searching algorithms.
- * Lawrenceville Press
- * June 10, 2011
- */
-
- public class Searches{
-
-	/**
-	 * Searches items array for goal
-	 * pre: items is sorted from low to high
-	 * post: Position of goal has been returned,
-	 * or -1 has been returned if goal not found.
-	 */
-	public static int binarySearch(int[] items, int start, int end, int goal) {
-
+public class Searches
+{
+	public static int binarySearch(int[] items, int start, int end, int goal)
+	{
 		if (start > end) {
 			return(-1);
 		} else {
@@ -31,14 +18,8 @@ package Mastery;
 		}
 	}
 
-
-	/**
-	 * Searches items array for goal
-	 * pre: items is sorted from low to high
-	 * post: Position of goal has been returned,
-	 * or -1 has been returned if goal not found.
-	 */
-	public static int ternarySearch(int[] items, int start, int end, int goal) {
+	public static int ternarySearch(int[] items, int start, int end, int goal)
+	{
 		int point1, point2;
 
 		if (start > end) {
@@ -63,3 +44,7 @@ package Mastery;
 		}
 	}
 }
+
+
+
+
