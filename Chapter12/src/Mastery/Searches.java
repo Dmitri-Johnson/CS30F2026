@@ -25,8 +25,8 @@ public class Searches
 		if (start > end) {
 			return(-1);
 		} else {
-			point1 = (start + end) / 3;			// 1/3 of the way
-			point2 = 2 * (start + end) / 3;		// 2/3 of the way
+			point1 = (start + end) / 3;	
+			point2 = 2 * (start + end) / 3;	
 			if (point2 > end) {
 				point2 = end;
 			}
